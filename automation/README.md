@@ -13,7 +13,22 @@ Universal automation system that keeps Google Chrome and Claude Desktop always r
 
 ## Installation
 
-### Windows
+### Quick Setup (Automatic Startup)
+
+**Option 1: Batch Script (Easiest)**
+```bash
+setup_windows_startup.bat
+```
+Double-click or run in Command Prompt. Requires admin privileges.
+
+**Option 2: PowerShell Script**
+```powershell
+# Right-click PowerShell > Run as Administrator, then:
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
+.\setup_windows_startup.ps1
+```
+
+### Manual Setup
 
 1. Run the script with Python:
 ```bash
@@ -26,11 +41,21 @@ python nitro5_claude_automation.py
    - Enable twice-daily maintenance
    - Begin continuous operation
 
-### Automatic Startup (Optional)
+### Startup Configuration Details
 
-To run on system startup, add a shortcut to:
-- **Startup Folder**: `C:\Users\[YourUsername]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
-- **Task Scheduler**: Create a task to run `python [path-to-script]` on login
+The setup scripts create a Windows Task Scheduler entry that:
+- Runs the automation on every system login
+- Executes with SYSTEM privileges (highest level)
+- Survives system restarts and crashes
+- Requires no user intervention
+
+**Manual Task Scheduler setup:**
+```
+Task Name: NITRO5_Claude_Automation
+Trigger: At logon
+Action: python [path-to-script]
+Run Level: Highest privileges
+```
 
 ## How It Works
 
