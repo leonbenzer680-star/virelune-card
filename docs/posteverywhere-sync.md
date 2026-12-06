@@ -5,6 +5,21 @@ One PostEverywhere account feeds both assistants. Each assistant connects to the
 **MCP server URL:** `https://mcp.posteverywhere.ai`
 **Connected accounts:** TikTok `L B6078` (id 12719), YouTube `Virelune Labs` (id 12718)
 
+## One command for every AI app on your computer
+
+Run this on your own computer (not in a cloud session). It finds the AI coding apps you have installed and adds PostEverywhere to each one:
+
+```bash
+npx add-mcp https://mcp.posteverywhere.ai -g -n posteverywhere -t http
+```
+
+- `-g` makes it work in every folder, not just one project.
+- Pick the apps from its checklist, or add `--all -y` to write all of them without asking.
+- Supported apps: Claude Code, Claude Desktop, Codex, Cursor, VS Code / Copilot, Gemini CLI, Grok Build, Windsurf, Zed, Cline, OpenCode, Goose, Kiro, Junie and more (`npx add-mcp list-agents`).
+- Then open each app once and sign in to PostEverywhere when it asks.
+
+Web-only apps aren't covered. Add the URL by hand in each one's connector settings: claude.ai, ChatGPT, and the Grok app on grok.com.
+
 ## Claude
 
 | Where | Setup | Daily command |
