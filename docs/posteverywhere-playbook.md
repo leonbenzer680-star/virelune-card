@@ -14,8 +14,8 @@ Status as of 2026-12-07.
 ## Audit findings (2026-12-07)
 - **TikTok L B6078:** 20 Virelune posts went to this personal account, each lesson twice: Dec 5 with the old 33-second files, Dec 6 with the new files. TikTok shows only 9 videos on it.
 - **Mislabeled TikTok posts (Dec 5 batch):** "Spotting Missing Identifiers" used video A (Reading Lab Reports), and "Reading Lab Reports" used video I (Spotting Missing Identifiers).
-- **PostEverywhere YouTube history:** 4 failed posts. Each hit YouTube's daily upload limit. One used video A under the title "Spotting Missing Identifiers". The live YouTube videos were uploaded outside PostEverywhere.
-- **Old media still in the library:** 3 older sets (Dec 5, 33-second, old voice) sit next to the current set. Only use these IDs:
+- **PostEverywhere YouTube history:** the 4 failed posts (daily upload limit, one with the wrong video) were deleted on 2026-12-07. YouTube health no longer shows failures. The live YouTube videos were uploaded outside PostEverywhere.
+- **Old media: cleaned up 2026-12-07.** The 21 old-voice copies were deleted, along with the 4 failed YouTube records. The library now holds only the current set plus the separate welcome clip:
   - A `dbe1d477`
   - B `78ac8bc9`
   - C `10cb1f88`
