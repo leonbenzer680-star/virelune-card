@@ -11,6 +11,24 @@ Status as of 2026-12-07.
 - **Held, no drafts:** E (Units and Scales) and Meet Professor Vee. YouTube removed both under its regulated-goods policy.
 - **Media to use:** the newest A–I uploads (Dec 6, 03:10 UTC) and Meet (Dec 5, 20:10 UTC). The library also holds 2–3 older copies of each file. Don't attach those.
 
+## Audit findings (2026-12-07)
+- **TikTok L B6078:** 20 Virelune posts went to this personal account, each lesson twice: Dec 5 with the old 33-second files, Dec 6 with the new files. TikTok shows only 9 videos on it.
+- **Mislabeled TikTok posts (Dec 5 batch):** "Spotting Missing Identifiers" used video A (Reading Lab Reports), and "Reading Lab Reports" used video I (Spotting Missing Identifiers).
+- **PostEverywhere YouTube history:** 4 failed posts. Each hit YouTube's daily upload limit. One used video A under the title "Spotting Missing Identifiers". The live YouTube videos were uploaded outside PostEverywhere.
+- **Old media still in the library:** 3 older sets (Dec 5, 33-second, old voice) sit next to the current set. Only use these IDs:
+  - A `dbe1d477`
+  - B `78ac8bc9`
+  - C `10cb1f88`
+  - D `0b835866`
+  - E `e892c28c`
+  - F `4c49a09b`
+  - G `ecbd0b6b`
+  - H `7232324b`
+  - I `6a937280`
+  - Meet `1bafa2d8`
+- **Drafts:** all 8 checked. Each has the right video, caption, YouTube title and category.
+- **YouTube:** 2 removals for regulated goods. Check Studio → Content → Restrictions, and the channel's strike status.
+
 ## Blockers only you can clear
 | # | Blocker | Fix |
 |---|---|---|
