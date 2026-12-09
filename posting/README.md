@@ -12,6 +12,7 @@ These are files only; nothing here posts anything. Post only from the official V
 | `video-scripts.txt` | 50 fifteen-second scripts (HOOK / BEAT / CTA) |
 | `images/README.md` | The 100 images to make, with a description of each |
 | `tools/pinterest_bulk.py` | Converts pins + schedule into Pinterest's bulk-upload format |
+| `tools/pinterest_post.py` | Posts pins through the Pinterest API, see `tools/README-pinterest-api.md` |
 
 Every caption ends with: "For laboratory use only. Not for human use. Not medical advice."
 
