@@ -1,0 +1,249 @@
+SCRIPT 01 | 15 seconds | BPC-157
+HOOK (0-3s): Here is BPC-157 in fifteen seconds.
+BEAT (3-10s): Batch 073026 tested at 99.26% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/product-bpc-157. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 02 | 15 seconds | BPC-157
+HOOK (0-3s): Most sellers never show you this about BPC-157.
+BEAT (3-10s): Labeled 10 mg, the lab measured 10.58 mg.
+CTA (10-15s): Read the full report at virelunelabs.com/product-bpc-157. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 03 | 15 seconds | BPC-157
+HOOK (0-3s): One thing to check about BPC-157.
+BEAT (3-10s): It is used in tissue repair research, and the full report is public.
+CTA (10-15s): Read the full report at virelunelabs.com/product-bpc-157. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 04 | 15 seconds | BPC-157
+HOOK (0-3s): What third-party testing says about BPC-157.
+BEAT (3-10s): $51.66 a vial, or 10 vials from one batch for $455.10.
+CTA (10-15s): Read the full report at virelunelabs.com/product-bpc-157. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 05 | 15 seconds | BPC-157
+HOOK (0-3s): Before you order, look at BPC-157.
+BEAT (3-10s): Outside lab, batch 073026, 99.26% purity, 10.58 mg measured.
+CTA (10-15s): Read the full report at virelunelabs.com/product-bpc-157. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 06 | 15 seconds | TB-500
+HOOK (0-3s): Here is TB-500 in fifteen seconds.
+BEAT (3-10s): Batch 080426 tested at 99.12% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tb-500. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 07 | 15 seconds | TB-500
+HOOK (0-3s): Most sellers never show you this about TB-500.
+BEAT (3-10s): Labeled 5 mg, the lab measured 6.10 mg.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tb-500. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 08 | 15 seconds | TB-500
+HOOK (0-3s): One thing to check about TB-500.
+BEAT (3-10s): It is used in cell migration research, and the full report is public.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tb-500. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 09 | 15 seconds | TB-500
+HOOK (0-3s): What third-party testing says about TB-500.
+BEAT (3-10s): $55.35 a vial, or 10 vials from one batch for $492.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tb-500. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 10 | 15 seconds | TB-500
+HOOK (0-3s): Before you order, look at TB-500.
+BEAT (3-10s): Outside lab, batch 080426, 99.12% purity, 6.10 mg measured.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tb-500. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 11 | 15 seconds | GHK-Cu
+HOOK (0-3s): Here is GHK-Cu in fifteen seconds.
+BEAT (3-10s): Batch B260410 tested at 99.98% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/product-ghk-cu. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 12 | 15 seconds | GHK-Cu
+HOOK (0-3s): Most sellers never show you this about GHK-Cu.
+BEAT (3-10s): Labeled 50 mg, the lab measured 54.31 mg.
+CTA (10-15s): Read the full report at virelunelabs.com/product-ghk-cu. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 13 | 15 seconds | GHK-Cu
+HOOK (0-3s): One thing to check about GHK-Cu.
+BEAT (3-10s): It is used in collagen research, and the full report is public.
+CTA (10-15s): Read the full report at virelunelabs.com/product-ghk-cu. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 14 | 15 seconds | GHK-Cu
+HOOK (0-3s): What third-party testing says about GHK-Cu.
+BEAT (3-10s): $29.52 a vial, the highest purity in our catalog.
+CTA (10-15s): Read the full report at virelunelabs.com/product-ghk-cu. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 15 | 15 seconds | GHK-Cu
+HOOK (0-3s): Before you order, look at GHK-Cu.
+BEAT (3-10s): Outside lab, batch B260410, 99.98% purity, 54.31 mg measured.
+CTA (10-15s): Read the full report at virelunelabs.com/product-ghk-cu. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 16 | 15 seconds | Selank
+HOOK (0-3s): Here is Selank in fifteen seconds.
+BEAT (3-10s): Third-party testing measured 99.87% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/product-selank. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 17 | 15 seconds | Selank
+HOOK (0-3s): Most sellers never show you this about Selank.
+BEAT (3-10s): It is used in neuropeptide research.
+CTA (10-15s): Read the full report at virelunelabs.com/product-selank. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 18 | 15 seconds | Selank
+HOOK (0-3s): One thing to check about Selank.
+BEAT (3-10s): The full report is posted on the product page.
+CTA (10-15s): Read the full report at virelunelabs.com/product-selank. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 19 | 15 seconds | Selank
+HOOK (0-3s): What third-party testing says about Selank.
+BEAT (3-10s): $46.74 a vial, with the purity result shown up front.
+CTA (10-15s): Read the full report at virelunelabs.com/product-selank. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 20 | 15 seconds | Selank
+HOOK (0-3s): Before you order, look at Selank.
+BEAT (3-10s): Second highest purity in our catalog: 99.87%.
+CTA (10-15s): Read the full report at virelunelabs.com/product-selank. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 21 | 15 seconds | NAD+
+HOOK (0-3s): Here is NAD+ in fifteen seconds.
+BEAT (3-10s): Third-party testing measured 98.05% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/product-nad-plus. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 22 | 15 seconds | NAD+
+HOOK (0-3s): Most sellers never show you this about NAD+.
+BEAT (3-10s): It is used in cellular metabolism research.
+CTA (10-15s): Read the full report at virelunelabs.com/product-nad-plus. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 23 | 15 seconds | NAD+
+HOOK (0-3s): One thing to check about NAD+.
+BEAT (3-10s): We post the result even though it is below 99%.
+CTA (10-15s): Read the full report at virelunelabs.com/product-nad-plus. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 24 | 15 seconds | NAD+
+HOOK (0-3s): What third-party testing says about NAD+.
+BEAT (3-10s): $46.74 a vial, with the full report on the page.
+CTA (10-15s): Read the full report at virelunelabs.com/product-nad-plus. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 25 | 15 seconds | NAD+
+HOOK (0-3s): Before you order, look at NAD+.
+BEAT (3-10s): Outside lab result: 98.05%, published as received.
+CTA (10-15s): Read the full report at virelunelabs.com/product-nad-plus. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 26 | 15 seconds | Tesamorelin
+HOOK (0-3s): Here is Tesamorelin in fifteen seconds.
+BEAT (3-10s): Third-party testing measured 99.44% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tesamorelin. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 27 | 15 seconds | Tesamorelin
+HOOK (0-3s): Most sellers never show you this about Tesamorelin.
+BEAT (3-10s): It is a GHRH analog used in endocrine research.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tesamorelin. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 28 | 15 seconds | Tesamorelin
+HOOK (0-3s): One thing to check about Tesamorelin.
+BEAT (3-10s): The full report is posted on the product page.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tesamorelin. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 29 | 15 seconds | Tesamorelin
+HOOK (0-3s): What third-party testing says about Tesamorelin.
+BEAT (3-10s): $95.94 a vial, with the purity result shown up front.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tesamorelin. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 30 | 15 seconds | Tesamorelin
+HOOK (0-3s): Before you order, look at Tesamorelin.
+BEAT (3-10s): Outside lab result: 99.44%, published in full.
+CTA (10-15s): Read the full report at virelunelabs.com/product-tesamorelin. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 31 | 15 seconds | the 10 vial packs
+HOOK (0-3s): Here is the 10 vial packs in fifteen seconds.
+BEAT (3-10s): BPC-157: 10 vials, one batch, $455.10.
+CTA (10-15s): Read the full report at virelunelabs.com/shop. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 32 | 15 seconds | the 10 vial packs
+HOOK (0-3s): Most sellers never show you this about the 10 vial packs.
+BEAT (3-10s): TB-500: 10 vials, one batch, $492.
+CTA (10-15s): Read the full report at virelunelabs.com/shop. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 33 | 15 seconds | the 10 vial packs
+HOOK (0-3s): One thing to check about the 10 vial packs.
+BEAT (3-10s): One batch means every vial matches one report.
+CTA (10-15s): Read the full report at virelunelabs.com/shop. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 34 | 15 seconds | the 10 vial packs
+HOOK (0-3s): What third-party testing says about the 10 vial packs.
+BEAT (3-10s): Both compounds are used in tissue repair research.
+CTA (10-15s): Read the full report at virelunelabs.com/shop. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 35 | 15 seconds | the 10 vial packs
+HOOK (0-3s): Before you order, look at the 10 vial packs.
+BEAT (3-10s): Pick a pack, check out as a guest, no account needed.
+CTA (10-15s): Read the full report at virelunelabs.com/shop. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 36 | 15 seconds | a lab report
+HOOK (0-3s): Here is a lab report in fifteen seconds.
+BEAT (3-10s): Look for three things: batch number, purity, measured amount.
+CTA (10-15s): Read the full report at virelunelabs.com/lab-reports. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 37 | 15 seconds | a lab report
+HOOK (0-3s): Most sellers never show you this about a lab report.
+BEAT (3-10s): Purity is the share of the sample that is the target compound.
+CTA (10-15s): Read the full report at virelunelabs.com/lab-reports. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 38 | 15 seconds | a lab report
+HOOK (0-3s): One thing to check about a lab report.
+BEAT (3-10s): Measured amount is what the lab found in the vial.
+CTA (10-15s): Read the full report at virelunelabs.com/lab-reports. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 39 | 15 seconds | a lab report
+HOOK (0-3s): What third-party testing says about a lab report.
+BEAT (3-10s): BPC-157 batch 073026: 99.26% purity, 10.58 mg measured.
+CTA (10-15s): Read the full report at virelunelabs.com/lab-reports. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 40 | 15 seconds | a lab report
+HOOK (0-3s): Before you order, look at a lab report.
+BEAT (3-10s): Third-party means an outside lab, not the seller.
+CTA (10-15s): Read the full report at virelunelabs.com/lab-reports. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 41 | 15 seconds | your batch number
+HOOK (0-3s): Here is your batch number in fifteen seconds.
+BEAT (3-10s): Every vial carries a batch number, like 073026.
+CTA (10-15s): Read the full report at virelunelabs.com/check-your-lab-report. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 42 | 15 seconds | your batch number
+HOOK (0-3s): Most sellers never show you this about your batch number.
+BEAT (3-10s): Enter it and the matching third-party report opens.
+CTA (10-15s): Read the full report at virelunelabs.com/check-your-lab-report. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 43 | 15 seconds | your batch number
+HOOK (0-3s): One thing to check about your batch number.
+BEAT (3-10s): TB-500 batch 080426 opens a report showing 99.12% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/check-your-lab-report. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 44 | 15 seconds | your batch number
+HOOK (0-3s): What third-party testing says about your batch number.
+BEAT (3-10s): GHK-Cu batch B260410 opens a report showing 99.98% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/check-your-lab-report. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 45 | 15 seconds | your batch number
+HOOK (0-3s): Before you order, look at your batch number.
+BEAT (3-10s): CJC-1295/Ipamorelin batch 071426 opens a report showing 99.86% purity.
+CTA (10-15s): Read the full report at virelunelabs.com/check-your-lab-report. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 46 | 15 seconds | the CJC-1295/Ipamorelin blend
+HOOK (0-3s): Here is the CJC-1295/Ipamorelin blend in fifteen seconds.
+BEAT (3-10s): CJC-1295 (no DAC) and Ipamorelin, blended in one research vial.
+CTA (10-15s): Read the full report at virelunelabs.com/product-cjc-1295-ipamorelin-blend. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 47 | 15 seconds | the CJC-1295/Ipamorelin blend
+HOOK (0-3s): Most sellers never show you this about the CJC-1295/Ipamorelin blend.
+BEAT (3-10s): Batch 071426 tested at 99.86% purity by an outside lab.
+CTA (10-15s): Read the full report at virelunelabs.com/product-cjc-1295-ipamorelin-blend. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 48 | 15 seconds | the CJC-1295/Ipamorelin blend
+HOOK (0-3s): One thing to check about the CJC-1295/Ipamorelin blend.
+BEAT (3-10s): It is used in growth hormone secretagogue research.
+CTA (10-15s): Read the full report at virelunelabs.com/product-cjc-1295-ipamorelin-blend. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 49 | 15 seconds | the CJC-1295/Ipamorelin blend
+HOOK (0-3s): What third-party testing says about the CJC-1295/Ipamorelin blend.
+BEAT (3-10s): $63.96 a vial, with the full report on the product page.
+CTA (10-15s): Read the full report at virelunelabs.com/product-cjc-1295-ipamorelin-blend. For laboratory use only. Not for human use. Not medical advice.
+
+SCRIPT 50 | 15 seconds | the CJC-1295/Ipamorelin blend
+HOOK (0-3s): Before you order, look at the CJC-1295/Ipamorelin blend.
+BEAT (3-10s): Third highest purity in our catalog: 99.86%.
+CTA (10-15s): Read the full report at virelunelabs.com/product-cjc-1295-ipamorelin-blend. For laboratory use only. Not for human use. Not medical advice.
